@@ -14,7 +14,7 @@
   <a href="https://www.youtube.com/@arunprakashg">YouTube</a>
 </p>
 
-Hey, I'm Arun. I've been writing code for about 8 years, from a Raspberry Pi assistant that told jokes in 2019 to a stickman brawler on Google Play in 2026.
+Hey, I'm Arun. I've been writing code for about 8 years, from a Raspberry Pi assistant that told jokes in 2019 to a stickman brawler for iPhone and Android in 2026.
 
 I design and build apps, the backends behind them, developer tools and AI agents. Lately it's a lot of Rust, a lot of Claude Code, and more games than I planned. Before that I spent a good while in Unity, shipping VR apps for Oculus Quest and Pico.
 
@@ -24,13 +24,13 @@ My sister taught me Windows XP and Microsoft Paint, and that gave me the confide
 
 ## Games
 
-The first three are free on Android, with iPhone versions on the way. All of them are at [games.arunprakashg.com](https://games.arunprakashg.com).
+The first three are for iPhone and Android: free on Google Play now, and with Apple for review. All of them are at [games.arunprakashg.com](https://games.arunprakashg.com).
 
 | Game | What it is | Play |
 | :-- | :-- | :-- |
-| [**Impact Frame**](https://impactframe.app) | A stickman brawler that prints every hit as loud as it lands. | [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.impactframe) · [Browser](https://impactframe.app/play/) |
-| [**KUROSEN**](https://kurosen.arunprakashg.com) | Draw a line and he cuts it. Draw a shape and it becomes a spell. | [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.kurosen) · [Browser demo](https://frank.arunprakashg.com) |
-| [**Just Another Drilling Game**](https://games.arunprakashg.com/#dig) | Dig for money. Spend it on digging. | [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.justanotherdrillinggame) |
+| [**Impact Frame**](https://impactframe.app) | A stickman brawler that prints every hit as loud as it lands. | [iPhone (soon) and Android](https://impactframe.app/#phones) · [Browser](https://impactframe.app/play/) |
+| [**KUROSEN**](https://kurosen.arunprakashg.com) | Draw a line and he cuts it. Draw a shape and it becomes a spell. | iPhone (soon) · [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.kurosen) · [Browser demo](https://frank.arunprakashg.com) |
+| [**Just Another Drilling Game**](https://games.arunprakashg.com/#dig) | Dig for money. Spend it on digging. | iPhone (soon) · [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.justanotherdrillinggame) |
 | [**Up & Adder**](https://upandadder.arunprakashg.com) | Snakes and ladders for 2 to 6, but you get a say. The board goes on the TV and everyone plays from their phone. | [Browser](https://upandadder.arunprakashg.com) |
 | [**First Law**](https://firstlaw.arunprakashg.com) | A wave-based space shooter. | [Browser](https://firstlaw.arunprakashg.com/play/) |
 | [**Riveted**](https://riveted.arunprakashg.com) | Build a vehicle out of blocks and take it into an 8 v 8 fight. Still being built, for Steam. | [Browser demo](https://riveted.arunprakashg.com/play/) |
@@ -40,10 +40,10 @@ The first three are free on Android, with iPhone versions on the way. All of the
 
 | App | What it does | Runs on |
 | :-- | :-- | :-- |
-| [**Twistgrip**](https://twistgrip.arunprakashg.com) | A live cockpit and ride replay for TVS bikes with a Bluetooth cluster, tested first on the Apache RTR 310. Not affiliated with TVS. [Open source](https://github.com/ArunPrakashG/twistgrip). | Android, iPhone, Wear OS |
+| [**Twistgrip**](https://twistgrip.arunprakashg.com) | A live cockpit and ride replay for TVS bikes with a Bluetooth cluster, tested first on the Apache RTR 310. Not affiliated with TVS. [Open source](https://github.com/ArunPrakashG/twistgrip). | [iPhone](https://apps.apple.com/app/twistgrip/id6847713673), [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.twistgrip), Wear OS |
 | [**xposed**](https://getxposed.link) | Right-click a file and get a private link and a QR code. It downloads straight from your computer, so nothing has to upload first. | Linux, macOS, Windows |
-| [**Relay**](https://resultchecker.arunprakashg.com) | Tells MGU students the moment their result is out and keeps the mark sheet on their phone. Over 50,000 downloads. | Android |
-| [**Gauge**](https://gauge.arunprakashg.com) | Shows how much BSNL fibre data you have left, plus bills and plans. Your login stays on your phone. Over 10,000 downloads. | Android |
+| [**Relay**](https://resultchecker.arunprakashg.com) | Tells MGU students the moment their result is out and keeps the mark sheet on their phone. Over 50,000 downloads. | iPhone (soon), [Android](https://play.google.com/store/apps/details?id=com.synnetic.resultchecker) |
+| [**Gauge**](https://gauge.arunprakashg.com) | Shows how much BSNL fibre data you have left, plus bills and plans. Your login stays on your phone. Over 10,000 downloads. | iPhone (soon), [Android](https://play.google.com/store/apps/details?id=bsnlfibertracker.app) |
 | [**Plume**](https://plume.arunprakashg.com) | Moves a WordPress media library to S3, R2 or similar storage, and brings it back if you change your mind. [Open source](https://github.com/ArunPrakashG/media-offload). | WordPress |
 
 ## Open source

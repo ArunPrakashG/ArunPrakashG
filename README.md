@@ -24,12 +24,12 @@ My sister taught me Windows XP and Microsoft Paint, and that gave me the confide
 
 ## Games
 
-The first three are for iPhone and Android, and free. Just Another Drilling Game is out on both. Impact Frame and KUROSEN are on Google Play now, with iPhone coming soon. All of them are at [games.arunprakashg.com](https://games.arunprakashg.com).
+The first three are for iPhone and Android, and free. KUROSEN and Just Another Drilling Game are out on both. Impact Frame is on Google Play now, with iPhone coming soon. All of them are at [games.arunprakashg.com](https://games.arunprakashg.com).
 
 | Game | What it is | Play |
 | :-- | :-- | :-- |
 | [**Impact Frame**](https://impactframe.app) | A stickman brawler that prints every hit as loud as it lands. | [iPhone (soon) and Android](https://impactframe.app/#phones) · [Browser](https://impactframe.app/play/) |
-| [**KUROSEN**](https://kurosen.arunprakashg.com) | Draw a line and he cuts it. Draw a shape and it becomes a spell. | iPhone (soon) · [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.kurosen) · [Browser demo](https://frank.arunprakashg.com) |
+| [**KUROSEN**](https://kurosen.arunprakashg.com) | Draw a line and he cuts it. Draw a shape and it becomes a spell. | [iPhone](https://apps.apple.com/app/id6851233157) · [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.kurosen) · [Browser demo](https://frank.arunprakashg.com) |
 | [**Just Another Drilling Game**](https://games.arunprakashg.com/#dig) | Dig for money. Spend it on digging. | [iPhone](https://apps.apple.com/app/id6850825794) · [Android](https://play.google.com/store/apps/details?id=com.arunprakashg.justanotherdrillinggame) |
 | [**Up & Adder**](https://upandadder.arunprakashg.com) | Snakes and ladders for 2 to 6, but you get a say. The board goes on the TV and everyone plays from their phone. | [Browser](https://upandadder.arunprakashg.com) |
 | [**First Law**](https://firstlaw.arunprakashg.com) | A wave-based space shooter. | [Browser](https://firstlaw.arunprakashg.com/play/) |
